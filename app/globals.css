@@ -1,26 +1,240 @@
+@layer theme, base, mui, components, utilities;
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+@font-face {
+  font-family: IRANYekanX;
+  font-style: normal;
+  font-weight: 100;
+  src: url("/fonts/woff/IRANYekanX-Thin.woff") format("woff"),
+    url("/fonts/woff2/IRANYekanX-Thin.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanX;
+  font-style: normal;
+  font-weight: 200;
+  src: url("/fonts/woff/IRANYekanX-UltraLight.woff") format("woff"),
+    url("/fonts/woff2/IRANYekanX-UltraLight.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanX;
+  font-style: normal;
+  font-weight: 300;
+  src: url("/fonts/woff/IRANYekanX-Light.woff") format("woff"),
+    url("/fonts/woff2/IRANYekanX-Light.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanX;
+  font-style: normal;
+  font-weight: 500;
+  src: url("/fonts/woff/IRANYekanX-Medium.woff") format("woff"),
+    url("/fonts/woff2/IRANYekanX-Medium.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanX;
+  font-style: normal;
+  font-weight: 600;
+  src: url("/fonts/woff/IRANYekanX-DemiBold.woff") format("woff"),
+    url("/fonts/woff2/IRANYekanX-DemiBold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanX;
+  font-style: normal;
+  font-weight: 800;
+  src: url("/fonts/woff/IRANYekanX-ExtraBold.woff") format("woff"),
+    url("/fonts/woff2/IRANYekanX-ExtraBold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanX;
+  font-style: normal;
+  font-weight: 900;
+  src: url("/fonts/woff/IRANYekanX-Black.woff") format("woff"),
+    url("/fonts/woff2/IRANYekanX-Black.woff2") format("woff2");
+}
+@font-face {
+  font-family: IRANYekanX;
+  font-style: normal;
+  font-weight: 950;
+  src: url("/fonts/woff/IRANYekanX-ExtraBlack.woff") format("woff"),
+    url("/fonts/woff2/IRANYekanX-ExtraBlack.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanX;
+  font-style: normal;
+  font-weight: 1000;
+  src: url("/fonts/woff/IRANYekanX-Heavy.woff") format("woff"),
+    url("/fonts/woff2/IRANYekanX-Heavy.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanX;
+  font-style: normal;
+  font-weight: bold;
+  src: url("/fonts/woff/IRANYekanX-Bold.woff") format("woff"),
+    url("/fonts/woff2/IRANYekanX-Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: IRANYekanX;
+  font-style: normal;
+  font-weight: normal;
+  src: url("/fonts/woff/IRANYekanX-Regular.woff") format("woff"),
+    url("/fonts/woff2/IRANYekanX-Regular.woff2") format("woff2");
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* color pallete */
+  --color-primary-700: #000757;
+  --color-primary-600: #354e96;
+  --color-primary-500: #1e3a8a;
+  --color-primary-400: #8e9cc5;
+  --color-primary-300: #a5b0d0;
+  --color-primary-200: #bbc4dc;
+  --color-primary-100: #e8ebf3;
+
+  --color-secondary-700: #322659;
+  --color-secondary-600: #4b3f72;
+  --color-secondary-500: #5d5280;
+  --color-secondary-400: #a59fb8;
+  --color-secondary-300: #b7b2c7;
+  --color-secondary-200: #c9c5d5;
+  --color-secondary-100: #edecf1;
+
+  --color-neutral-700: #0c0c0c;
+  --color-neutral-600: #575b5f;
+  --color-neutral-500: #8a8e92;
+  --color-neutral-400: #a3a7ab;
+  --color-neutral-300: #d9d9d9;
+  --color-neutral-200: #d6dade;
+  --color-neutral-100: #ffffff;
+
+  --color-state-error: #de3131;
+  --color-state-success: #3a9d41;
+  --color-state-info: #0060ca;
+
+  --color-background: #f0f4f8;
+
+  /* typography */
+  --text-display1: 4rem;
+  --text-display1--leading: 140%;
+  --text-display1--font-weight: 700;
+
+  --text-display2: 3.5rem;
+  --text-display2--leading: 140%;
+  --text-display2--font-weight: 700;
+
+  --text-h1: 2.75rem;
+  --text-h1--leading: 140%;
+  --text-h1--font-weight: 700;
+
+  --text-h2: 2.25rem;
+  --text-h2--leading: 140%;
+  --text-h2--font-weight: 700;
+
+  --text-h3: 2rem;
+  --text-h3--leading: 140%;
+  --text-h3--font-weight: 700;
+
+  --text-h4: 1.5rem;
+  --text-h4--leading: 140%;
+  --text-h4--font-weight: 700;
+
+  --text-h5: 1.25rem;
+  --text-h5--leading: 140%;
+  --text-h5--font-weight: 700;
+
+  --text-h6: 1rem;
+  --text-h6--leading: 140%;
+  --text-h6--font-weight: 700;
+
+  --text-body1: 1.25rem;
+  --text-body1--leading: 180%;
+  --text-body1--font-weight: 400;
+
+  --text-body2: 1.125rem;
+  --text-body2--leading: 180%;
+  --text-body2--font-weight: 400;
+
+  --text-body3: 1rem;
+  --text-body3--leading: 180%;
+  --text-body3--font-weight: 400;
+
+  --text-body4: 0.875rem;
+  --text-body4--leading: 180%;
+  --text-body4--font-weight: 400;
+
+  --text-caption1: 0.875rem;
+  --text-caption1--leading: 180%;
+  --text-caption1--font-weight: 400;
+
+  --text-caption2: 0.75rem;
+  --text-caption2--leading: 180%;
+  --text-caption2--font-weight: 400;
+
+  --text-caption3: 0.625rem;
+  --text-caption3--leading: 180%;
+  --text-caption3--font-weight: 400;
+
+  --text-button1: 1rem;
+  --text-button1--leading: 180%;
+  --text-button1--font-weight: 400;
+
+  --text-button2: 0.875rem;
+  --text-button2--leading: 180%;
+  --text-button2--font-weight: 400;
+
+  --text-overline1: 1rem;
+  --text-overline1--leading: 180%;
+  --text-overline1--font-weight: 700;
+
+  --text-overline2: 0.75rem;
+  --text-overline2--leading: 180%;
+  --text-overline2--font-weight: 700;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  font-family: IRANYekanX, sans-serif;
+  font-display: swap;
+  -moz-font-feature-settings: "ss02";
+  -webkit-font-feature-settings: "ss02";
+  font-feature-settings: "ss02";
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--color-white);
+  color: var(--color-gray-900);
+}
+
+html,
+body {
+  height: 100dvh;
+}
+
+/* custom scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: var(--color-gray-200);
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background: var(--color-gray-500);
+  border-radius: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gray-600);
+}
+
+/* no scrollbar */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
 }
